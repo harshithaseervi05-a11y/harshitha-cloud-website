@@ -33,6 +33,7 @@ This repository contains `index.html`, a single-page professional website built 
 
 - LinkedIn: https://www.linkedin.com/in/harshitha-seervi--/
 - GitHub: https://github.com/harshithaseervi05-a11y
+- AWS Builder Center: https://builder.aws.com/community/@harshithaseervi09
 
 ## Projects
 
